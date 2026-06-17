@@ -1,4 +1,4 @@
-# Smail Nour (ACHRAF) - Software Architect & AI Engineer
+# Smail ELHALBALI DEV 369 AI - Software Architect & AI Engineer
 
 ## Architecte Full-Stack | Diagnostic Automobile | Intelligence Artificielle
 
